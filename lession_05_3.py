@@ -13,8 +13,6 @@ average = count / len(students)
 print(len(students))
 print(average)
 
-
-
 numbers = [5,4,6,7,8,9]
 
 count = 0
